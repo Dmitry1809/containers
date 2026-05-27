@@ -1,0 +1,33 @@
+{
+  "name": "containers",
+  "version": "1.0.0",
+  "description": "**Важно**: каждая задача выполняется в виде отдельного проекта с собственным GitHub репозиторием.",
+  "homepage": "https://github.com/Dmitry1809/containers#readme",
+  "bugs": {
+    "url": "https://github.com/Dmitry1809/containers/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Dmitry1809/containers.git"
+  },
+  "license": "ISC",
+  "author": "Dmitry1809",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "lint": "eslint"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.6",
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.5",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.4.0",
+    "globals": "^17.6.0",
+    "jest": "^30.4.2"
+  },
+  "dependencies": {
+    "core-js": "^3.49.0"
+  }
+}
